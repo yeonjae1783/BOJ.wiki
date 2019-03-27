@@ -2,24 +2,19 @@
 ## (백준 온라인 저지 문제 풀이)
 
 ### 1. 알고리즘과 입/출력
-- Hello World[Hello World](https://www.acmicpc.net/problem/11052)
-  -ab
-
-    -ab
-aA+B
-`fff`
-- A+B - 2
->1111
-- A+B - 3
-- A+B - 4
-- A+B - 5
-- A+B - 6
-- A+B - 7
-- A+B - 8
-- 그대로 출력하기
-- 그대로 출력하기 2
-- 숫자의 합
-- 열 개씩 끊어 출력하기
+- [Hello World](https://www.acmicpc.net/problem/2557)
+- [A+B](https://www.acmicpc.net/problem/1000)
+- [A+B - 2](https://www.acmicpc.net/problem/2558)
+- [A+B - 3](https://www.acmicpc.net/problem/10950)
+- [A+B - 4](https://www.acmicpc.net/problem/10951)
+- [A+B - 5](https://www.acmicpc.net/problem/10952)
+- [A+B - 6](
+- [A+B - 7]
+- [A+B - 8]
+- [그대로 출력하기]
+- [그대로 출력하기 2]
+- [숫자의 합]
+- [열 개씩 끊어 출력하기]
 
 
 ### 2. 자료구조 1
