@@ -41,3 +41,4 @@
 - [1, 2, 3 더하기](https://www.acmicpc.net/problem/9095)
 - [쉬운 계단 수](https://www.acmicpc.net/problem/10844)
 - [오르막 수](https://www.acmicpc.net/problem/11057)
+- [이친수](https://www.acmicpc.net/problem/2193)
